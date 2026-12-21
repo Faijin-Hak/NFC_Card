@@ -1,7 +1,7 @@
 // EDIT YOUR PERSONAL INFORMATION HERE.
 const profile = {
     name: 'FAIJIN HAK',
-    role: 'IT Graduate | Tech Enthusiast',
+    role: 'IT Graduate',
     location: 'Philippines',
     bio: 'IT graduate from MSU-Maguindanao with knowledge in basic programming, computer troubleshooting, and Microsoft Office.',
     photo: 'assets/profile.jpg',

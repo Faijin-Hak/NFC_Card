@@ -2,28 +2,34 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101014">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0d0c10">
+    <meta name="color-scheme" content="dark">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
     <title>FAIJIN HAK | Digital Card</title>
+    <link rel="apple-touch-icon" href="assets/profile.jpg">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
     <main class="shell">
         <header class="top">
-            <span class="brand"><span class="dot"></span> F H / DIGITAL ID</span>
+            <span class="brand"><span class="dot"></span>Faijin Hak</span>
             <button id="share" class="icon-btn" aria-label="Share profile">↗</button>
         </header>
         <section class="hero">
             <div class="cover">
-                <span>PERSONAL DIGITAL CARD<br><small>DESIGNED TO CONNECT</small></span>
-                <svg viewBox="0 0 48 48" width="40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <span>Digital card<small>Tap. Connect. Stay in touch.</small></span>
+                <svg viewBox="0 0 48 48" width="38" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
                     <path d="M13 18q8 6 0 12M20 12q15 12 0 24M28 6q22 18 0 36" stroke-linecap="round"/>
                 </svg>
             </div>
             <div class="identity">
                 <div class="avatar"><img src="assets/profile.jpg" alt="Faijin Hak" id="photo" fetchpriority="high"></div>
-                <span class="eyebrow">HELLO, NICE TO MEET YOU</span>
+                <span class="eyebrow">Hello, nice to meet you</span>
                 <h1 id="name">FAIJIN HAK</h1>
                 <p id="role" class="role"></p>
                 <p id="location" class="location"></p>
@@ -37,7 +43,7 @@
         </section>
         <div class="details">
             <section class="panel gallery" aria-label="Photo gallery">
-                <div class="section-title"><h2>My moments</h2><span>PHOTO GALLERY</span></div>
+                <div class="section-title"><h2>My moments</h2></div>
                 <div class="gallery-stage" id="gallery-stage">
                     <img id="gallery-photo" src="assets/photo1.JPG" alt="Photo 1 of 4">
                     <button class="gallery-arrow prev" id="gallery-prev" aria-label="Previous photo">&#10094;</button>
@@ -50,15 +56,15 @@
                 </div>
             </section>
             <section class="panel">
-                <div class="section-title"><h2>Contact information</h2><span>01 / CONTACT</span></div>
+                <div class="section-title"><h2>Contact information</h2></div>
                 <div id="contacts"></div>
             </section>
             <section class="panel">
-                <div class="section-title"><h2>Connect with me</h2><span>02 / SOCIALS</span></div>
+                <div class="section-title"><h2>Connect with me</h2></div>
                 <div id="socials" class="socials"></div>
             </section>
             <section class="panel payment">
-                <div class="section-title"><h2>GCash payment</h2><span>03 / PAYMENT</span></div>
+                <div class="section-title"><h2>GCash payment</h2></div>
                 <div class="gcash-head"><span class="gmark">G</span><div><strong id="wallet-name">FAIJIN HAK</strong><small>GCash account</small></div></div>
                 <div id="wallets"></div>
                 <div class="qr-wrap">
@@ -68,7 +74,7 @@
                 </div>
             </section>
             <section class="panel payment maribank">
-                <div class="section-title"><h2>MariBank transfer</h2><span>04 / BANK</span></div>
+                <div class="section-title"><h2>MariBank transfer</h2></div>
                 <div class="gcash-head mari-head">
                     <span class="gmark mari-mark" aria-hidden="true">M</span>
                     <div><strong id="mari-name">FAIJIN HAK</strong><small>MariBank account</small></div>
@@ -82,7 +88,7 @@
                 </div>
             </section>
         </div>
-        <footer><div id="offline-status" role="status"></div><span class="dot"></span> Tap. Connect. Stay in touch.<br><small>FAIJIN HAK / DIGITAL CARD</small></footer>
+        <footer><div id="offline-status" role="status"></div><span class="dot"></span> Tap. Connect. Stay in touch.<br><small>Faijin Hak · Digital card</small></footer>
     </main>
     <dialog id="qr-dialog">
         <button id="close" class="icon-btn" aria-label="Close QR">×</button>

@@ -1,6 +1,6 @@
 // Keep this list in sync with the image paths in script.js.
 const base = self.registration.scope;
-const cacheName = 'digital-card:' + base + ':v1';
+const cacheName = 'digital-card:' + base + ':v2';
 const files = [
     'index.html', 'style.css', 'script.js', 'assets/profile.jpg',
     'assets/photo1.JPG', 'assets/photo2.JPG', 'assets/photo3.JPG',
